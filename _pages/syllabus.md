@@ -168,7 +168,7 @@ schedule:
         points: 15
         submission_types: "onpaper"
     readings:
-      - rtitle: "Introduction to Databases (link no longer available)"
+      - rtitle: "Introduction to Databases"
         rlink: false
   - week: "0"
     date: "1"
